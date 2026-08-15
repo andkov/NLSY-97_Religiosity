@@ -1,0 +1,25 @@
+                                                   The FREQ Procedure
+
+                                                   Cumulative    Cumulative
+KEY!SEX (SYMBOL) 1997    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------------
+Male                             5     50.00            5        50.00
+Female                           5     50.00           10       100.00
+
+                                                 Cumulative    Cumulative
+CV_SAMPLE_TYPE 1997    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------
+Cross-sectional               10    100.00           10       100.00
+
+                                                              Cumulative    Cumulative
+KEY!RACE_ETHNICITY (SYMBOL) 1997    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------------------------
+Hispanic                                    6     60.00            6        60.00
+Non-Black / Non-Hispanic                    4     40.00           10       100.00
+
+                                                                  Cumulative    Cumulative
+HOW OFTEN R ATTEND WORSHIP SERV 2000    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------------------------
+.V                                              4     40.00            4        40.00
+0                                               5     50.00            9        90.00
+About twice a month / 24 times                  1     10.00           10       100.00

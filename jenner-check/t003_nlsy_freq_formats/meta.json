@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_nlsy_freq_formats",
+  "source_file": "NLSY97_Religion_08032013/NLSY97_Religion_08032013.sas",
+  "source_blob_sha": "a4d82dd7b233a486bb6a239aeb77ec24fa6ad271",
+  "source_commit": "2264ca844872cfafefd6301480faf74959082f6f",
+  "notes": "The source script ships a large PROC FORMAT + PROC FREQ tabulation block entirely commented out as a template (labelled 'You can uncomment and edit the PROC FORMAT and PROC FREQ statements'). This bundle uncomments a real slice of it -- the value-label formats for sex (vx2f), sample type (vx11f), race/ethnicity (vx12f) and worship-attendance frequency (vx20f), copied verbatim from the source's commented block -- and runs PROC FREQ against 8 of the script's own labeled variables (sex, sample type, race, 2000 attendance) using 10 real rows sampled from NLSY97_Religion_08032013.dat (via DATALINES, since the runner uploads only script text). The missing-value recode array uses the same explicit-variable-list + indexed-loop idiom as t001 for the same reason."
+}

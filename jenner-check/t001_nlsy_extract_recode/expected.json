@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-15T06:20:00Z",
+  "_captured_run_id": "r_b2fabc78cd7b486aa6d12d79f0f936a2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Option VALIDVARNAME changed to ANY.",
+    "NOTE: Read 20 rows from DATALINES.",
+    "NOTE: Wrote new_data (20 rows, 70 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

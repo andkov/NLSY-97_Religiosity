@@ -1,0 +1,18 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA new_data
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote new_data (10 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT vx2f defined (3 ranges).
+NOTE: FORMAT vx11f defined (2 ranges).
+NOTE: FORMAT vx12f defined (4 ranges).
+NOTE: FORMAT vx20f defined (8 ranges).
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

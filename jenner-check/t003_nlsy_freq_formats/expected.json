@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-15T06:30:00Z",
+  "_captured_run_id": "r_9ffe1eb4ff724912ae8a63730a99b6df",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote new_data (10 rows, 8 columns).",
+    "NOTE: FORMAT vx2f defined (3 ranges).",
+    "NOTE: FORMAT vx20f defined (8 ranges).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

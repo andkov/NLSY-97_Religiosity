@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_nlsy_typology_macro",
+  "source_file": "NLSY97_Religion_24102012/data_transformations.sas",
+  "source_blob_sha": "aeb5c366ab9e5798e4ec0df7f9cf8b5571faf7cf",
+  "source_commit": "2264ca844872cfafefd6301480faf74959082f6f",
+  "notes": "The small/nonmiss/recoded/categorized pipeline and the %typology macro (do year=2000 to 2010, recodes 1-8 worship-attendance scale into Absentee/Irregular/Goer) are copied unmodified. The leading 'Gender Format'/'Attendance Format' block in the source is broken syntax (stray */; delimiters, not valid SAS) and was dropped; the upstream 'set Data_nlsy_97_religion_24102012;' now reads a small inline mock dataset shaped like the columns this script keeps (10 rows, 1-8 attendance scale, 0/1 belief items) instead of the real extract, since that extract is produced by a separate script and isn't itself present as a dataset in this repo. PROC EXPORT's hardcoded C:\\Dropbox path was rewritten to a relative filename."
+}
