@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-15T06:15:00Z",
+  "_captured_run_id": "r_70d8c67ef950499caa0b1f17d5814fb0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote small (10 rows, 47 columns).",
+    "NOTE: Wrote nonmiss (4 rows, 47 columns).",
+    "NOTE: Wrote recoded (4 rows, 53 columns).",
+    "NOTE: Wrote categorized (4 rows, 64 columns).",
+    "NOTE: Exported 4 rows to categorized.csv."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

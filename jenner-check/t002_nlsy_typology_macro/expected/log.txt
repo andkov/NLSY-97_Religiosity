@@ -1,0 +1,48 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Data_nlsy_97_religion_24102012
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote Data_nlsy_97_religion_24102012 (10 rows, 47 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA small
+
+
+NOTE: Read 10 rows from Data_nlsy_97_religion_24102012.
+NOTE: Wrote small (10 rows, 47 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA nonmiss
+
+
+NOTE: Read 4 rows from small.
+NOTE: Wrote nonmiss (4 rows, 47 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA recoded
+
+
+NOTE: Read 4 rows from nonmiss.
+NOTE: Wrote recoded (4 rows, 53 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA categorized
+
+
+NOTE: Read 4 rows from recoded.
+NOTE: Wrote categorized (4 rows, 64 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=categorized
+
+NOTE: PROC PRINT completed: 4 observations printed, 64 variables
+NOTE: PROC EXPORT data=WORK.categorized outfile=categorized.csv
+
+NOTE: Exported 4 rows to categorized.csv.

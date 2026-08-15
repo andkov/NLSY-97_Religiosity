@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_nlsy_extract_recode",
+  "source_file": "NLSY97_Religion_08032013/NLSY97_Religion_08032013.sas",
+  "source_blob_sha": "a4d82dd7b233a486bb6a239aeb77ec24fa6ad271",
+  "source_commit": "2264ca844872cfafefd6301480faf74959082f6f",
+  "notes": "The INFILE-driven DATA step, the 70-variable INPUT list, variable labels, and PROC MEANS are copied from the NLSY Investigator extract script. The original reads NLSY97_Religion_08032013.dat via INFILE; this bundle inlines 20 real rows taken from that same .dat file via DATALINES so the bundle is self-contained (the runner uploads only script text, not sibling data files). The special-missing-value recode (do over an array of the numeric variables, mapping -1..-5 to .R/.D/.I/.V/.N) is preserved in full but rewritten from the source's 'array nvarlist _numeric_; do over nvarlist;' form to an equivalent explicit-list array with indexed do-loop over dim(), listing the same 70 variables the source's array already covers -- same recoding logic and intent, different array-declaration idiom."
+}
